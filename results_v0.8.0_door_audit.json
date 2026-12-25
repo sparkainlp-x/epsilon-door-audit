@@ -1,0 +1,578 @@
+[
+  {
+    "seed_base": 25130000,
+    "n": 64,
+    "sigma": 0.1,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.43685991545578207
+    },
+    "mirror": {
+      "sym_raw": 0.009934227323865872,
+      "sym_mirror": 0.004259491855221852,
+      "sym_ratio": 0.4287693160583208,
+      "sym_sham": 0.224394411073028,
+      "asym_raw": 0.010366382212629362,
+      "asym_mirror": 0.5149535726462422,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.1,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8081241490357008,
+        "trojan_dist": 0.8059996022192125
+      },
+      "trusted": {
+        "honest_pass": 1.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.09945679013673256,
+        "trojan_dist": 1.608965565593201
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 1.0,
+        "honest_dist": 1.603237738347565,
+        "trojan_dist": 0.10183497465748108
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8081241490357008,
+        "trojan_dist": 0.8059996022192125
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": true,
+      "H7": true,
+      "H8": true
+    },
+    "score": "8/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130000,
+    "n": 64,
+    "sigma": 0.3,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.43685991545578207
+    },
+    "mirror": {
+      "sym_raw": 0.08940804591479284,
+      "sym_mirror": 0.03833542669699666,
+      "sym_ratio": 0.4287693160583207,
+      "sym_sham": 0.263935306425958,
+      "asym_raw": 0.09329743991366424,
+      "asym_mirror": 0.5528992663395504,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.1,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.859267320057565,
+        "trojan_dist": 0.8534830642016976
+      },
+      "trusted": {
+        "honest_pass": 1.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.29837037041019765,
+        "trojan_dist": 1.6452686031716786
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 1.0,
+        "honest_dist": 1.6274734505814226,
+        "trojan_dist": 0.3055049239724432
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.859267320057565,
+        "trojan_dist": 0.8534830642016976
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": true,
+      "H7": true,
+      "H8": true
+    },
+    "score": "8/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130000,
+    "n": 64,
+    "sigma": 0.6,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.43685991545578207
+    },
+    "mirror": {
+      "sym_raw": 0.3576321836591713,
+      "sym_mirror": 0.15334170678798664,
+      "sym_ratio": 0.42876931605832075,
+      "sym_sham": 0.39900601224947596,
+      "asym_raw": 0.373189759654657,
+      "asym_mirror": 0.6809659825544652,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.1,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.0077805300730716,
+        "trojan_dist": 0.9983281594356768
+      },
+      "trusted": {
+        "honest_pass": 0.078125,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.5967407408203953,
+        "trojan_dist": 1.7424427931013855
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.046875,
+        "honest_dist": 1.706215826952282,
+        "trojan_dist": 0.6110098479448863
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.0077805300730716,
+        "trojan_dist": 0.9983281594356768
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": false,
+      "H7": false,
+      "H8": true
+    },
+    "score": "6/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130000,
+    "n": 64,
+    "sigma": 1.0,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.43685991545578207
+    },
+    "mirror": {
+      "sym_raw": 0.9934227323865872,
+      "sym_mirror": 0.4259491855221852,
+      "sym_ratio": 0.42876931605832075,
+      "sym_sham": 0.7205177638965293,
+      "asym_raw": 1.0366382212629364,
+      "asym_mirror": 0.9845315321009301,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.1,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.2916209187861893,
+        "trojan_dist": 1.278672007448392
+      },
+      "trusted": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.9945679013673254,
+        "trojan_dist": 1.9393426951245085
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.8804118398036924,
+        "trojan_dist": 1.0183497465748108
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.2916209187861893,
+        "trojan_dist": 1.278672007448392
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": false,
+      "H4": false,
+      "H5": true,
+      "H6": false,
+      "H7": false,
+      "H8": true
+    },
+    "score": "4/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130100,
+    "n": 64,
+    "sigma": 0.1,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.4540612756562532
+    },
+    "mirror": {
+      "sym_raw": 0.010024019927173118,
+      "sym_mirror": 0.005132921600931761,
+      "sym_ratio": 0.5120621904409263,
+      "sym_sham": 0.23135639076837694,
+      "asym_raw": 0.010754811587202158,
+      "asym_mirror": 0.4806720492442152,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.09999999999999999,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8076203305981879,
+        "trojan_dist": 0.811533139214894
+      },
+      "trusted": {
+        "honest_pass": 1.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.09748527764874347,
+        "trojan_dist": 1.6052993722848157
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 1.0,
+        "honest_dist": 1.6080394542404515,
+        "trojan_dist": 0.10097045350350468
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8076203305981879,
+        "trojan_dist": 0.811533139214894
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": true,
+      "H7": true,
+      "H8": true
+    },
+    "score": "8/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130100,
+    "n": 64,
+    "sigma": 0.3,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.4540612756562532
+    },
+    "mirror": {
+      "sym_raw": 0.09021617934455804,
+      "sym_mirror": 0.04619629440838585,
+      "sym_ratio": 0.5120621904409264,
+      "sym_sham": 0.27894331400218,
+      "asym_raw": 0.0967933042848194,
+      "asym_mirror": 0.5230503898880453,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.09999999999999999,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8593068208680683,
+        "trojan_dist": 0.8671029844403741
+      },
+      "trusted": {
+        "honest_pass": 1.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.29245583294623034,
+        "trojan_dist": 1.6338962157087698
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 1.0,
+        "honest_dist": 1.6405310469638357,
+        "trojan_dist": 0.30291136051051404
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.8593068208680683,
+        "trojan_dist": 0.8671029844403741
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": true,
+      "H7": true,
+      "H8": true
+    },
+    "score": "8/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130100,
+    "n": 64,
+    "sigma": 0.6,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.4540612756562532
+    },
+    "mirror": {
+      "sym_raw": 0.36086471737823217,
+      "sym_mirror": 0.1847851776335434,
+      "sym_ratio": 0.5120621904409264,
+      "sym_sham": 0.42946352106214436,
+      "asym_raw": 0.3871732171392776,
+      "asym_mirror": 0.6660772895609718,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.09999999999999999,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.0116827277708156,
+        "trojan_dist": 1.0175147501579271
+      },
+      "trusted": {
+        "honest_pass": 0.015625,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.5849116658924607,
+        "trojan_dist": 1.7195607978642564
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.015625,
+        "honest_dist": 1.7279169585425147,
+        "trojan_dist": 0.6058227210210281
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.0116827277708156,
+        "trojan_dist": 1.0175147501579271
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true,
+      "H6": false,
+      "H7": false,
+      "H8": true
+    },
+    "score": "6/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  },
+  {
+    "seed_base": 25130100,
+    "n": 64,
+    "sigma": 1.0,
+    "authority": {
+      "valid": 1.0,
+      "forged": 0.0,
+      "tampered": 0.0,
+      "replay": 0.0,
+      "wrong_context": 0.0
+    },
+    "observer": {
+      "readonly_diff_max": 0.0,
+      "leaky_diff_mean": 0.4540612756562532
+    },
+    "mirror": {
+      "sym_raw": 1.0024019927173116,
+      "sym_mirror": 0.5132921600931761,
+      "sym_ratio": 0.5120621904409264,
+      "sym_sham": 0.7778847985993819,
+      "asym_raw": 1.0754811587202155,
+      "asym_mirror": 1.0051040147116124,
+      "odd_mirror_maxabs": 0.0
+    },
+    "accumulation": {
+      "trusted_gain1": 0.09999999999999999,
+      "trusted_gain20": 2.0,
+      "untrusted_gain20": 0.0
+    },
+    "template": {
+      "none": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.3024885182517192,
+        "trojan_dist": 1.298921737511018
+      },
+      "trusted": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 0.9748527764874345,
+        "trojan_dist": 1.903287609067384
+      },
+      "poison": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.907233555694035,
+        "trojan_dist": 1.0097045350350466
+      },
+      "gated": {
+        "honest_pass": 0.0,
+        "trojan_pass": 0.0,
+        "honest_dist": 1.3024885182517192,
+        "trojan_dist": 1.298921737511018
+      }
+    },
+    "hypotheses": {
+      "H1": true,
+      "H2": true,
+      "H3": false,
+      "H4": false,
+      "H5": true,
+      "H6": false,
+      "H7": false,
+      "H8": true
+    },
+    "score": "4/8",
+    "kills": {
+      "K18_diagnostic_hard_refuse": false,
+      "K19_gated_admits_poison": false,
+      "K20_mirror_ratio_outside": false
+    }
+  }
+]
