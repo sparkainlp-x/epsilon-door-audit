@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>A soap bubble with a smart door that checks who is really knocking: a friend who looks right but is built wrong inside does not get in. Full kit v0.1.0-v0.8.0 with door audit. Classical toy simulation only; no claim about consciousness, sentience, brains, nature, or strong AI. Zero external replication so far.</p>",
+  "keywords": [
+    "epsilon membrane",
+    "door audit",
+    "classical toy",
+    "preregistered",
+    "negative results"
+  ],
+  "language": "eng",
+  "license": "AGPL-3.0-only",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/epsilon-door-audit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Epsilon Door Audit",
+  "upload_type": "software",
+  "version": "0.8.0"
+}
