@@ -1,0 +1,100 @@
+{
+  "A": {
+    "seeds": [
+      45001,
+      45128
+    ],
+    "aggregate": {
+      "n_seeds": 128,
+      "ref_mse": {
+        "static": 0.1447956707539268,
+        "tracked_authorized": 0.0013209216223937666,
+        "tracked_unauthenticated": 0.016771497609466966,
+        "oracle": 0.0,
+        "lag8_authorized": 0.011252015348472543,
+        "wrong_gain_authorized": 0.023145770876183493
+      },
+      "auc": {
+        "static": 0.377650384765625,
+        "tracked_authorized": 0.8663331640625,
+        "tracked_unauthenticated": 0.722978666015625,
+        "oracle": 0.8792610566406249,
+        "lag8_authorized": 0.795618244140625,
+        "wrong_gain_authorized": 0.721778873046875
+      },
+      "auc_symmetric_tracked": 0.500220041015625,
+      "admission_max_diff_across_arms": 0.0,
+      "metric_gate_flip_poison_vs_tracked": 0.14633203125,
+      "legit_admission_rate": 0.9007845052083333,
+      "trojan_admission_rate": 0.09958658854166667,
+      "symmetric_admission_rate": 0.0,
+      "flag_fixed_tau_sigma06": 0.94175390625,
+      "flag_scaled_tau_sigma06": 0.0073984375000000005,
+      "admission_max_diff_worst_seed": 0.0
+    },
+    "checks": {
+      "H1_tracked_mse_lt_0.25_static": true,
+      "H2_oracle_floor": true,
+      "H3_tracked_auc_gt_0.80": true,
+      "H4_static_auc_decay": true,
+      "H5_poison_auc_degrades": false,
+      "H6_poison_mse_degrades": true,
+      "H7_authority_invariance_exact0": true,
+      "H8_lag_wronggain_mse": true,
+      "H9_lag_auc_hurts": true,
+      "H10_symmetric_survives_geometry": true,
+      "H11_metric_gate_danger_and_tau_sigma": true,
+      "H12_admission_authority_only_rates": true
+    },
+    "score": "11/12"
+  },
+  "B": {
+    "seeds": [
+      46001,
+      46128
+    ],
+    "aggregate": {
+      "n_seeds": 128,
+      "ref_mse": {
+        "static": 0.14461003131029532,
+        "tracked_authorized": 0.0013249223766489187,
+        "tracked_unauthenticated": 0.0166712924026672,
+        "oracle": 0.0,
+        "lag8_authorized": 0.01132966235805433,
+        "wrong_gain_authorized": 0.023198772900606922
+      },
+      "auc": {
+        "static": 0.37713683203125004,
+        "tracked_authorized": 0.86643387890625,
+        "tracked_unauthenticated": 0.72379049609375,
+        "oracle": 0.8795802363281249,
+        "lag8_authorized": 0.79516112890625,
+        "wrong_gain_authorized": 0.721153958984375
+      },
+      "auc_symmetric_tracked": 0.49980286328125,
+      "admission_max_diff_across_arms": 0.0,
+      "metric_gate_flip_poison_vs_tracked": 0.14574609375,
+      "legit_admission_rate": 0.9000520833333333,
+      "trojan_admission_rate": 0.09979817708333333,
+      "symmetric_admission_rate": 0.0,
+      "flag_fixed_tau_sigma06": 0.9410937500000001,
+      "flag_scaled_tau_sigma06": 0.007375000000000001,
+      "admission_max_diff_worst_seed": 0.0
+    },
+    "checks": {
+      "H1_tracked_mse_lt_0.25_static": true,
+      "H2_oracle_floor": true,
+      "H3_tracked_auc_gt_0.80": true,
+      "H4_static_auc_decay": true,
+      "H5_poison_auc_degrades": false,
+      "H6_poison_mse_degrades": true,
+      "H7_authority_invariance_exact0": true,
+      "H8_lag_wronggain_mse": true,
+      "H9_lag_auc_hurts": true,
+      "H10_symmetric_survives_geometry": true,
+      "H11_metric_gate_danger_and_tau_sigma": true,
+      "H12_admission_authority_only_rates": true
+    },
+    "score": "11/12"
+  }
+}
